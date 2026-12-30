@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+
+  <!-- Page title and social sharing preview -->
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Rehan Shekh | AI &amp; Machine Learning Developer</title>
+    <meta name="description" content="Rehan Rahuf Shekh’s AI and machine learning portfolio. Explore conversational search, multi-agent systems, and serverless applications built with Python and AWS.">
+    <meta name="theme-color" content="#080c10">
+    <meta property="og:title" content="Rehan Shekh | AI &amp; Machine Learning Developer">
+    <meta property="og:description" content="Explore my Python and AWS projects, from voice-driven flat searches in Pune to a multi-agent clinical research prototype.">
+    <meta property="og:url" content="https://rehanshaikh18.github.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://rehanshaikh18.github.io/preview.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="mark.svg" type="image/svg+xml">
+    <link rel="preload" href="fonts/SpaceGrotesk_700Bold.woff" as="font" type="font/woff" crossorigin>
+    <link href="style.css" rel="stylesheet">
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Top navigation -->
+    <header>
+      <div class="wrap bar">
+        <a href="#home" class="logo" aria-label="Rehan Shekh home">
+        <img width="56" height="39" src="mark.svg" alt=""></a>
+        <nav id="nav" aria-label="Main">
+          <a href="#home" aria-current="location">Home</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#about">About</a>
+        </nav>
+        <a class="talk button" href="#contact"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-1"/></svg> Get in touch</a>
+        <button class="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="nav"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-2"/></svg></button>
+      </div>
+    </header>
+    <main id="main">
+
+      <!-- Home | Edit the name, role, short introduction and availability here. -->
+      <section class="hero" id="home">
+        <div class="wrap intro">
+          <div class="bio">
+            <!-- <div class="status">Available for internship -->
+            <!-- </div> -->
+            <h1>Rehan Shekh<span>.</span></h1>
+            <p class="role">AI &amp; Machine Learning Developer</p>
+            <p class="pitch">I build AI applications with Python, LLMs and AWS, from voice search for flats in Pune to multi-agent systems for clinical research.</p>
+            <div class="actions">
+              <a class="button primary" href="#projects"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-3"/></svg> View projects</a>
+              <a class="button" href="Rehan-Shekh-Resume.pdf" download><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-4"/></svg> Download résumé</a>
+            </div>
+            <div class="social">
+              <a href="https://github.com/rehanshaikh18" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-5"/></svg></a>
+              <a href="https://www.linkedin.com/in/rehan-shaikh-66372b324/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-6"/></svg></a>
+              <a href="mailto:rrshaikh073@gmail.com" aria-label="Email Rehan" title="Email Rehan"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-1"/></svg></a>
+              <span class="place"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-7"/></svg> Maharashtra, India</span>
+            </div>
+          </div>
+          <div class="art" aria-hidden="true">
+            <div class="sculpt">
+              <img src="field.webp" alt="" width="1600" height="1400" fetchpriority="high">
+            </div><i></i><i></i><i></i><i></i>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects | Each article contains a card and a template for its detail window. -->
+      <section class="wrap block" id="projects">
+        <div class="sectionhead">
+          <h2>Selected projects<span>.</span></h2>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button aria-pressed="true" data-filter="all">All</button>
+            <button aria-pressed="false" data-filter="ai">Gen AI</button>
+            <button aria-pressed="false" data-filter="cloud">Cloud</button>
+          </div>
+        </div>
+        <div class="cards">
+
+          <!-- Voice Flat Finder -->
+          <article data-group="ai cloud">
+            <img src="voice.webp" alt="" width="1200" height="480">
+            <div class="inside">
+              <h3>Voice Flat Finder</h3>
+              <p>Search for flats in Pune by voice, then add a nearby school or a lower budget without repeating the whole search.</p>
+              <ul>
+                <li>Whisper</li>
+                <li>Llama 3.3</li>
+                <li>AWS Lambda</li>
+              </ul>
+              <button class="details" aria-haspopup="dialog" aria-label="View Voice Flat Finder details">View details <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-8"/></svg></button>
+            </div>
+            <template>
+              <h4>One search, two requests</h4>
+              <blockquote>“Find a 2 BHK in Baner under ₹70 lakh.”<br>“Only show flats near a hospital.”</blockquote>
+              <p>The second request keeps the location, budget and apartment size from the first. Asking for a new search clears those preferences.</p>
+              <h4>How I built it</h4>
+              <p>The browser detects silence and sends the recording through API Gateway. A Python Lambda function calls Whisper for transcription, then uses Llama 3.3 70B through Groq to update the search filters.</p>
+              <p>The function filters DynamoDB listings and checks nearby amenities using OpenStreetMap’s Overpass API. The results show which amenities were found for each property.</p>
+            </template>
+          </article>
+
+          <!-- MedAgentix AI -->
+          <article data-group="ai">
+            <img src="med.webp" alt="" width="1200" height="480">
+            <div class="inside">
+              <h3>MedAgentix AI</h3>
+              <p>A research prototype that combines symptom analysis, risk assessment and medical document processing in one workflow.</p>
+              <ul>
+                <li>Python</li>
+                <li>Flask</li>
+                <li>RAG</li>
+                <li>OCR</li>
+              </ul>
+              <button class="details" aria-haspopup="dialog" aria-label="View MedAgentix AI details">View details <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-8"/></svg></button>
+            </div>
+            <template>
+              <h4>From notes to a structured report</h4>
+              <p>Clinical information can be spread across a patient’s description and uploaded documents. Our team built a prototype that brings these inputs together for review.</p>
+              <h4>How it works</h4>
+              <p>A Flask backend coordinates agents for symptom extraction, disease prediction and risk assessment. OCR extracts text from documents. Retrieval-augmented generation supplies medical context for questions and low-confidence predictions.</p>
+              <p>The system flags potential warning signs and produces separate reports for clinicians and patients. This is an academic prototype with no claim of clinical validation.</p>
+            </template>
+          </article>
+
+          <!-- Multimodal Energy Auditor -->
+          <article data-group="ai cloud">
+            <img src="energy.webp" alt="" width="1200" height="480" loading="lazy">
+            <div class="inside">
+              <h3>Multimodal Energy Auditor</h3>
+              <p>Turn a photo of an electricity bill into an estimate of carbon emissions using the energy consumption shown on the bill.</p>
+              <ul>
+                <li>Gemini Vision</li>
+                <li>AWS S3</li>
+                <li>DynamoDB</li>
+              </ul>
+              <button class="details" aria-haspopup="dialog" aria-label="View Multimodal Energy Auditor details">View details <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-8"/></svg></button>
+            </div>
+            <template>
+              <h4>From image to estimate</h4>
+              <p>I used Gemini Vision to extract energy usage from uploaded images. The application applies a Central Electricity Authority baseline emission factor to the extracted consumption to estimate CO₂ emissions.</p>
+              <h4>Cloud architecture</h4>
+              <p>Amazon S3 stores uploads, AWS Lambda runs the processing steps, and DynamoDB stores the extracted data for reporting. I deployed this pipeline in the AWS Mumbai region.</p>
+            </template>
+          </article>
+
+          <!-- Spam Email Detection -->
+          <article data-group="ml">
+            <img src="spam.webp" alt="" width="1200" height="480" loading="lazy">
+            <div class="inside">
+              <h3>Spam Email Detection</h3>
+              <p>Paste an email into a Streamlit app to see whether a machine learning model classifies it as spam or legitimate.</p>
+              <ul>
+                <li>Scikit-learn</li>
+                <li>Naive Bayes</li>
+                <li>Streamlit</li>
+              </ul>
+              <button class="details" aria-haspopup="dialog" aria-label="View Spam Email Detection details">View details <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-8"/></svg></button>
+            </div>
+            <template>
+              <h4>Turning words into features</h4>
+              <p>I used CountVectorizer to convert training messages into word counts and trained a Multinomial Naive Bayes classifier to distinguish spam from legitimate emails.</p>
+              <h4>Running a prediction</h4>
+              <p>The Streamlit interface accepts a new email and applies the same vocabulary used during training. The model uses those counts to predict a label, which appears directly in the app.</p>
+            </template>
+          </article>
+        </div>
+        <div class="repos">
+          <h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-5"/></svg> More on GitHub</h3>
+          <a target="_blank" rel="noopener" href="https://github.com/rehanshaikh18/serverless-image-resizer">Serverless Image Optimizer</a>
+          <a target="_blank" rel="noopener" href="https://github.com/rehanshaikh18/Semester-Project-II">Text Similarity Checker</a>
+          <a target="_blank" rel="noopener" href="https://github.com/rehanshaikh18/aws-story-to-speech-polly-project">Story to Speech</a>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="wrap block lined" id="skills">
+        <h2>Technical skills<span>.</span></h2>
+        <div class="skillset">
+          <div>
+            <h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-9"/></svg> AI &amp; machine learning</h3>
+            <p>Scikit-learn, NLP, feature extraction, model training and evaluation, Pandas, NumPy</p>
+          </div>
+          <div>
+            <h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-10"/></svg> Generative AI</h3>
+            <p>LLMs, LangChain, RAG, multi-agent systems, Whisper, Groq API, Gemini API</p>
+          </div>
+          <div>
+            <h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-11"/></svg> Programming &amp; APIs</h3>
+            <p>Python, SQL, JavaScript, Java, Flask, REST APIs, Streamlit, Node.js</p>
+          </div>
+          <div>
+            <h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-12"/></svg> Cloud &amp; development</h3>
+            <p>AWS Lambda, DynamoDB, API Gateway, S3, EC2, Docker, Git, GitHub Actions</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- About, education and training -->
+      <section id="about" class="wrap block lined about">
+        <div>
+          <h2>About me<span>.</span></h2>
+          <p>I’m Rehan Rahuf Shekh, a final-year AI and Machine Learning student based in Maharashtra, India.</p>
+          <p>I like working on the parts of an AI application that connect a model to the person using it. For Voice Flat Finder, that meant figuring out when someone had finished speaking and which preferences to keep when they changed their mind.</p>
+          <a class="textlink" target="_blank" rel="noopener" href="Rehan-Shekh-Resume.pdf"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-13"/></svg> Read my résumé</a>
+        </div>
+        <div class="study">
+          <h3>Education &amp; training</h3>
+          <div>
+            <small>2023 – 2027 · Expected</small>
+            <h4>B.Tech in AI &amp; Machine Learning</h4>
+            <p>R. C. Patel Institute of Technology, Shirpur &nbsp;·&nbsp; 7.8 CGPA</p>
+          </div>
+          <div>
+            <small>Jun – Aug 2026</small>
+            <h4>AWS with Python</h4>
+            <p>Symbiosis Skills and Professional University, Pune</p>
+          </div>
+          <div>
+            <small>Dec 2025</small>
+            <h4>Ultimate Data Science Course</h4>
+            <p>CodeWithHarry</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact | Update both the email link and visible address. -->
+      <section id="contact" class="lined">
+        <div class="wrap block">
+          <h2>Get in touch<span>.</span></h2>
+          <p>I’m open to internships and entry-level roles in AI, machine learning and Python development.</p>
+          <div class="email">
+            <a href="mailto:rrshaikh073@gmail.com">rrshaikh073@gmail.com</a>
+            <button id="copy" title="Copy email" aria-label="Copy email address"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-14"/></svg></button><span role="status" id="feedback"></span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer links -->
+    <footer class="wrap"><span>© Rehan Rahuf Shekh</span>
+      <a href="https://github.com/rehanshaikh18" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/rehan-shekh" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="#home">Back to top</a>
+    </footer>
+
+    <!-- Shared project dialog | app.js fills this when someone clicks a card. -->
+    <dialog aria-labelledby="project-title">
+      <button class="close" aria-label="Close project"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-15"/></svg></button>
+      <div id="story">
+      </div>
+    </dialog>
+    <!-- Icons used above -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="icon-1" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></symbol>
+  <symbol id="icon-2" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+  <symbol id="icon-3" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></symbol>
+  <symbol id="icon-4" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
+  <symbol id="icon-5" viewBox="0 0 24 24"><path d="M9 22v-3.7c-4 .9-4-1.9-5.6-2.4M15 22v-3.6c0-1-.2-1.6-.7-2.1 3.1-.4 6.2-1.5 6.2-6.6 0-1.4-.5-2.6-1.4-3.5.1-.4.6-1.9-.1-3.7 0 0-1.2-.4-4 1.4a13 13 0 0 0-6 0C6.2 2.1 5 2.5 5 2.5c-.7 1.8-.2 3.3-.1 3.7-.9.9-1.4 2.1-1.4 3.5 0 5.1 3.1 6.2 6.2 6.6-.5.5-.7 1.1-.7 2.1"/></symbol>
+  <symbol id="icon-6" viewBox="0 0 24 24"><path d="M3 9h3.5v12H3zM10 9h3.5v1.7c2.3-3.3 7.5-2.5 7.5 2.8V21h-3.6v-6.3c0-3.6-3.9-3.5-3.9 0V21H10z"/><circle cx="4.7" cy="4.7" r="1.9"/></symbol>
+  <symbol id="icon-7" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="icon-8" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+  <symbol id="icon-9" viewBox="0 0 24 24"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M9 13a4.5 4.5 0 0 0 3-4"/><path d="M6.003 5.125A3 3 0 0 0 6.401 6.5"/><path d="M3.477 10.896a4 4 0 0 1 .585-.396"/><path d="M6 18a4 4 0 0 1-1.967-.516"/><path d="M12 13h4"/><path d="M12 18h6a2 2 0 0 1 2 2v1"/><path d="M12 8h8"/><path d="M16 8V5a2 2 0 0 1 2-2"/><circle cx="16" cy="13" r=".5"/><circle cx="18" cy="3" r=".5"/><circle cx="20" cy="21" r=".5"/><circle cx="20" cy="8" r=".5"/></symbol>
+  <symbol id="icon-10" viewBox="0 0 24 24"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></symbol>
+  <symbol id="icon-11" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></symbol>
+  <symbol id="icon-12" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol>
+  <symbol id="icon-13" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+  <symbol id="icon-14" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+  <symbol id="icon-15" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+</svg>
+</body>
+</html>
